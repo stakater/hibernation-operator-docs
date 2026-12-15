@@ -90,13 +90,6 @@
     "aliases": []
   },
   {
-    "version": "ci-docs-target-pull-request",
-    "title": "ci-docs-target-pull-request",
-    "aliases": [
-      "latest"
-    ]
-  },
-  {
     "version": "0.1-fix-for-RS-status",
     "title": "0.1-fix-for-RS-status",
     "aliases": []
